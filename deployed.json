@@ -1,0 +1,9 @@
+{
+  "chainId": 79111,
+  "world": "0x69D1f1B02E72f266861095Edcc129a086bC9CBCb",
+  "modules": {
+    "market": {"name": "集市", "address": "0x9620C789841B6C1bA1c0016768eEBFEB17D6aEEE"},
+    "city": {"name": "青石城", "address": "0x65f9Dc2b983d17b4E9cFb91C11B354Be1843059a", "taxItem": 0, "dailyTax": 1},
+    "shipyard": {"name": "船坞", "address": "0x56C323193eAD0B745D19C85dE42a6dEA0db1A459", "plankItem": 10, "planksPerShip": 6, "ironItem": 14, "ironPerShip": 2}
+  }
+}

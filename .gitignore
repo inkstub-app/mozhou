@@ -1,0 +1,6 @@
+# Foundry build outputs
+out/
+cache/
+broadcast/
+lcov.info
+.DS_Store
